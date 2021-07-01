@@ -1,6 +1,6 @@
 * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
   * [Getting Started](https://github.com/hmrc/android-components/wiki/Getting-Started)
-  * [Usage](https://github.com/hmrc/android-components/wiki/Components)
+  * [Usage](https://github.com/hmrc/android-components/wiki/Usage)
     * [Atoms](https://github.com/hmrc/android-components/wiki/Atoms)
     * [Molecules](https://github.com/hmrc/android-components/wiki/Molecules)
     * [Organisms](https://github.com/hmrc/android-components/wiki/Organisms)
