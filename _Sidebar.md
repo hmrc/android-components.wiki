@@ -4,3 +4,8 @@
     * [Atoms](https://github.com/hmrc/android-components/wiki/Atoms)
     * [Molecules](https://github.com/hmrc/android-components/wiki/Molecules)
     * [Organisms](https://github.com/hmrc/android-components/wiki/Organisms)
+    * [Theming](https://github.com/hmrc/android-components/wiki/Theming)
+    * [Colours](https://github.com/hmrc/android-components/wiki/Colours)
+    * [Spacing](https://github.com/hmrc/android-components/wiki/Spacing)
+  * [Components Test](https://github.com/hmrc/android-components/wiki/Components-Test)
+  * [Releasing](https://github.com/hmrc/android-components/wiki/Releasing)
