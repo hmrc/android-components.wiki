@@ -28,4 +28,4 @@ Note: the PR does not need to merged for the release to happen
 ### Components Test library
 
 1. Increment the version number in `components-test/build.gradle`, then commit & push these changes.
-2. Go to [Bitrise](https://app.bitrise.io/app/08593f02ad3e13fe) and start a build using master branch and the `publish_test_library` workflow
+2. Run `bundle exec fastlane release_test_version`
