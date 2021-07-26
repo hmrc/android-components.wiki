@@ -16,6 +16,8 @@
 
 If you want to explicitly state the padding for the child views (eg. for secondary buttons) then use the `removeDefaultChildPadding()` method to remove any default padding from the children, or in xml set `app:childPadding="false"`.
 
+If you want to make the card tappable, then add a click listener with `setOnClickListener(clickHandler: () -> Unit)`. This will also display a chevron on the card to show it has an onward action to the user. If you want to add a custom content description to the chevron, use `setChevronContentDescription(description: CharSequence)`.
+
 
 ### Status Card View
 
