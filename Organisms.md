@@ -190,6 +190,11 @@ Optionally, buttons can be added to the headline section using `setHeadlineButto
     app:title="@string/menu_panel_placeholder_title" />
 ```
 
-Optionally, a choice of notification can be added to the right side of the title with `showNotification(notificationCount: Int = 0)`.
-Providing a `notificationCount` greater than 0, will show a notification with a number inside a rounded square, otherwise it'll be a blank circle notification.
-The notification can also be removed by using `hideNotification()`.
+Optionally, a choice of notification can be added to the right side of the title with `showNotification(notificationType: Notification)`.
+
+There are three types of `Notification`: `Count(val count: Int = 0)`, `New`, . 
+* `None`: This is the default state of the menu panel and does not need to be set.
+* `Count(val count: Int = 0)`: This is the default state of `showNotification()` if no type is provided and shows a blank circle notification. Alternatively, you can provide a `count` parameter greater than 0 to show a notification with a number inside a rounded square.
+* `New`: This displays the word 'New' inside a rounded square.
+
+The notification can be removed by using `hideNotification()`.
