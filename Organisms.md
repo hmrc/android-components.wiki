@@ -192,7 +192,7 @@ Optionally, buttons can be added to the headline section using `setHeadlineButto
 
 Optionally, a choice of notification can be added to the right side of the title with `showNotification(notificationType: Notification)`.
 
-There are three types of `Notification`: `Count(val count: Int = 0)`, `New`, . 
+There are three types of `Notification`:
 * `None`: This is the default state of the menu panel and does not need to be set.
 * `Count(val count: Int = 0)`: This is the default state of `showNotification()` if no type is provided and shows a blank circle notification. Alternatively, you can provide a `count` parameter greater than 0 to show a notification with a number inside a rounded square.
 * `New`: This displays the word 'New' inside a rounded square.
