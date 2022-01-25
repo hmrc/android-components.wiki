@@ -200,6 +200,8 @@ status.onSecondaryButtonClickedListener = { // do something }
     app:iconTintColor="@color/hmrc_black"/>
 ```
 
+By default the `WarningView` has 8dp padding. If you wish to remove this, use the attribute `app:defaultPadding="false"`.
+
 ### Tab Bar View
 
 ```xml
