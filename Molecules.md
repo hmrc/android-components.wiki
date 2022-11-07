@@ -213,6 +213,8 @@ By default the `WarningView` has 8dp padding. If you wish to remove this, use th
 
 There are 2 styles available for the Tab Bar, `TabBar` and `TabBar.Dark`. The component extends the `TabLayout` Android class, so you can add tabs using either the `TabLayout.addTab` methods or by using 'TabLayout.setUpWithViewPager'.
 
+Note: When used with `ViewPager2`, all `TabBarView` components should be declared above the `ViewPager2` view in the xml layout.
+
 ### Select Row View
 
 ```xml
