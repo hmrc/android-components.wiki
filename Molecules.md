@@ -241,3 +241,24 @@ Note: When used with `ViewPager2`, all `TabBarView` components should be declare
 ```
 
 In order to be notified of a row being selected, `SelectRowView`s should be a direct child of a `SelectRowGroup` and a listener should be set on the `SelectRowGroup` using `setOnRowSelectedListener(listener: OnRowSelectedListener?)`
+
+### Donut Chart View
+
+This displays a donut shaped chart based on two values.
+
+```xml
+<uk.gov.hmrc.components.molecule.donut.DonutChartView
+    android:id="@+id/donut_example_1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>
+```
+There are default colours but these can be changed via app:color1/app:color2
+
+```xml
+<uk.gov.hmrc.components.molecule.donut.DonutChartView
+    android:id="@+id/donut_example_1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:color1="@color/hmrc_red"
+    app:color2="@color/hmrc_blue" />
+```
