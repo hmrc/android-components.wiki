@@ -65,6 +65,8 @@ multi_column_row.setText3ClickAction("do custom action") {
 }
 ```
 
+If you need to add one content description for the whole row, use `setWholeRowContentDescription("custom row content description")`.
+
 ### Text Input View
 
 ```xml
