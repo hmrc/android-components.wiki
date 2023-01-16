@@ -246,7 +246,9 @@ In order to be notified of a row being selected, `SelectRowView`s should be a di
 
 ### Donut Chart View
 
-This displays a donut shaped chart based on two values.
+This displays a donut shaped chart based on two or three values. To display the values in the donut, use `startAnimation(value1: Float, value2: Float, value3: Float = 0f, shouldAnimate: Boolean)`. 
+
+**Note:** the values should be added in descending order to ensure they are drawn correctly, eg `donutExample1.startAnimation(75f, 20f, 5f, shouldAnimate = true)`.
 
 ```xml
 <uk.gov.hmrc.components.molecule.donut.DonutChartView
@@ -254,7 +256,7 @@ This displays a donut shaped chart based on two values.
     android:layout_width="match_parent"
     android:layout_height="wrap_content"/>
 ```
-There are default colours but these can be changed via app:color1/app:color2
+There are default colours but these can be changed via app:color1/app:color2/app:color3
 
 ```xml
 <uk.gov.hmrc.components.molecule.donut.DonutChartView
@@ -262,5 +264,6 @@ There are default colours but these can be changed via app:color1/app:color2
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     app:color1="@color/hmrc_red"
-    app:color2="@color/hmrc_blue" />
+    app:color2="@color/hmrc_blue"
+    app:color3="@color/hmrc_green" />
 ```
