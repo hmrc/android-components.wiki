@@ -203,11 +203,11 @@ The notification can be removed by using `hideNotification()`.
 
 ```xml
 <uk.gov.hmrc.components.organism.card.MiniAdvertCardView
-            android:id="@+id/mini_advert_placeholder"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="@dimen/hmrc_spacing_16"
-            app:title="@string/title_body_cta_placeholder_button" />
+    android:id="@+id/mini_advert_placeholder"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/hmrc_spacing_16"
+    app:title="@string/title_body_cta_placeholder_button" />
 ```
 ```kotlin
 mini_advert_card.setOnClickListener { // do something on click }
