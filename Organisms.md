@@ -198,3 +198,17 @@ There are three types of `Notification`:
 * `New`: This displays the word 'New' inside a rounded square.
 
 The notification can be removed by using `hideNotification()`.
+
+### Mini Advert Card View
+
+```xml
+<uk.gov.hmrc.components.organism.card.MiniAdvertCardView
+            android:id="@+id/mini_advert_placeholder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/hmrc_spacing_16"
+            app:title="@string/title_body_cta_placeholder_button" />
+```
+```kotlin
+mini_advert_card.setOnClickListener { // do something on click }
+```
