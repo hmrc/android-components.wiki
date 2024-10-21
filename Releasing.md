@@ -19,7 +19,7 @@ Please follow the [installation instructions](https://github.com/cli/cli#install
 
 To release you need to:
 * Have a valid Bitrise access token saved in your path under the variable name `BITRISE_TOKEN`. See [Bitrise docs](https://devcenter.bitrise.io/api/authentication).
-* Set the environment variable `ANDROID_COMPONENTS_COMPOSE_RELEASE_WORKFLOW_ID` in your bash/ZSH profile. Speak with [Jemma](https://github.com/jemmaSlater) to obtain these values.
+* Set the environment variable `ANDROID_COMPONENTS_COMPOSE_RELEASE_WORKFLOW_ID` in your bash/ZSH profile. This can be found in Bitwarden.
 
 To release the library, run `bundle exec fastlane release_components_compose_version` and choose to bump either the major, minor or patch when prompted.
 
@@ -35,7 +35,7 @@ Note: the PR does not need to merged for the release to happen
 
 To release you need to:
 * Have a valid Bitrise access token saved in your path under the variable name `BITRISE_TOKEN`. See [Bitrise docs](https://devcenter.bitrise.io/api/authentication).
-* Set two environment variables: `ANDROID_COMPONENTS_APP_SLUG` & `ANDROID_COMPONENTS_RELEASE_WORKFLOW_ID`, in your bash/ZSH profile. Speak with [Chris](https://github.com/chrisob55) to obtain these values.
+* Set two environment variables: `ANDROID_COMPONENTS_APP_SLUG` & `ANDROID_COMPONENTS_RELEASE_WORKFLOW_ID`, in your bash/ZSH profile. These can be found in Bitwarden.
 
 To release the library, run `bundle exec fastlane tag_release` and choose to bump either the major, minor or patch when prompted.
 
